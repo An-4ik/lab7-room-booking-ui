@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+.env*
+*.local
+*.log
+ЛР7.pdf
+output/
