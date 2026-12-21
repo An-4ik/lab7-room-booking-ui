@@ -56,4 +56,4 @@ npm run dev
 
 В [checks.yml](.github/workflows/checks.yml) на каждый pull request запускаются три независимые проверки — `test`, `check`, `build`. После push в main [pages.yml](.github/workflows/pages.yml) повторяет их и публикует собранный каталог dist в GitHub Pages. Параллельное задание собирает вариант сервера с CORS, проверяет в запущенном контейнере создание, конфликт и отмену и публикует образ в GHCR с тегами latest и SHA коммита.
 
-Код, тесты и конфигурация подготовлены с помощью ChatGPT (Codex).
+
